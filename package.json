@@ -1,0 +1,10 @@
+{
+  "name": "mission-control",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mission Control Portfolio",
+  "scripts": {
+    "start": "npx live-server .",
+    "format": "prettier --write ."
+  }
+}
