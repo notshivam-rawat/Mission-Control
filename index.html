@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mission Control | Shivam Rawat</title>
+    <meta name="description" content="Mission Control is the cloud engineering portfolio of Shivam Rawat, a Cloud Computing and DevOps undergraduate building private IaaS platforms and AWS infrastructure.">
+    <meta name="author" content="Shivam Rawat">
+    <meta name="theme-color" content="#0B0F14">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://notshivamrawat.github.io/Mission-Control/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mission Control | Shivam Rawat">
+    <meta property="og:description" content="Cloud Computing and DevOps portfolio for Shivam Rawat.">
+    <meta property="og:image" content="assets/images/og-image.png">
+    <meta property="og:url" content="https://notshivamrawat.github.io/Mission-Control/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mission Control | Shivam Rawat">
+    <meta name="twitter:description" content="Building the Future with Cloud.">
+    <meta name="twitter:image" content="assets/images/og-image.png">
+    <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+    <link rel="alternate icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="assets/logo/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Shivam Rawat",
+        "jobTitle": "Cloud Computing & DevOps Undergraduate",
+        "url": "https://notshivamrawat.github.io/Mission-Control/",
+        "email": "mailto:chshivamrawat@gmail.com",
+        "telephone": "+91 7302630600",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Mathura",
+          "addressRegion": "Uttar Pradesh",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://github.com/Notshivamrawat",
+          "https://www.linkedin.com/in/shivam-rawat-51b527326"
+        ],
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "GLA University, Mathura"
+        },
+        "knowsAbout": ["AWS", "OpenNebula", "Linux", "DevOps", "Cloud Infrastructure", "Docker", "Terraform"]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to mission content</a>
+
+    <div class="loader" data-loader aria-live="polite" aria-label="Mission Control loading">
+      <div class="loader__panel">
+        <img src="assets/logo/logo.svg" alt="Mission Control SR logo" width="64" height="64">
+        <div>
+          <p class="eyebrow">Mission Control</p>
+          <h1>Booting cloud operations</h1>
+        </div>
+        <div class="loader__checks" aria-hidden="true">
+          <span>Identity verified</span>
+          <span>Deployments online</span>
+          <span>Comms secure</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header" data-header>
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Mission Control home">
+          <img src="assets/logo/logo.svg" alt="" width="38" height="38">
+          <span>Mission Control</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav__links" id="nav-menu" data-nav-menu>
+          <a href="#dashboard">Dashboard</a>
+          <a href="#identity">Identity</a>
+          <a href="#deployments">Deployments</a>
+          <a href="#credentials">Credentials</a>
+          <a href="#terminal">Terminal</a>
+          <a class="nav__recruiter" href="#recruiter" data-recruiter-link>Recruiter Mode</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section" id="top" aria-labelledby="hero-title">
+        <div class="hero__grid">
+          <div class="hero__copy reveal">
+            <p class="eyebrow">Cloud Operations Center</p>
+            <h1 id="hero-title">Building the Future with Cloud</h1>
+            <p class="hero__subtitle">Cloud Computing & DevOps Undergraduate</p>
+            <p class="hero__description">Designing scalable cloud infrastructure, building private cloud platforms, and continuously learning modern DevOps technologies.</p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#deployments">View Deployments</a>
+              <a class="button button--ghost" href="assets/resume/Shivam_Rawat.pdf" download>Download Deployment Profile</a>
+            </div>
+          </div>
+
+          <div class="hero__visual reveal" aria-label="Mission dashboard with animated cloud routes">
+            <div class="portrait-frame">
+              <img src="assets/images/profile-black.jpg" alt="Shivam Rawat in a black shirt" width="520" height="650" fetchpriority="high">
+            </div>
+            <div class="orbital-console" aria-hidden="true">
+              <canvas id="globe-canvas" width="520" height="520"></canvas>
+              <div class="console-card console-card--top">
+                <span>Region</span><strong>ap-south-1</strong>
+              </div>
+              <div class="console-card console-card--bottom">
+                <span>Mission Status</span><strong>Operational</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dashboard" id="dashboard" aria-labelledby="dashboard-title">
+        <div class="section__header reveal">
+          <p class="eyebrow">Mission Dashboard</p>
+          <h2 id="dashboard-title">Infrastructure signal at a glance.</h2>
+          <p>Live-style operational cards summarize the cloud engineering profile without unnecessary decoration.</p>
+        </div>
+        <div class="dashboard__grid reveal" id="mission-metrics"></div>
+      </section>
+
+      <section class="section identity" id="identity" aria-labelledby="identity-title">
+        <div class="identity__image reveal">
+          <img src="assets/images/profile-blue.jpg" alt="Shivam Rawat in a blue blazer" width="520" height="650" loading="lazy">
+        </div>
+        <div class="identity__content reveal">
+          <p class="eyebrow">Identity Service</p>
+          <h2 id="identity-title">Shivam Rawat</h2>
+          <p class="lead">Cloud Computing & DevOps undergraduate who enjoys designing infrastructure instead of simply writing software.</p>
+          <p>Motivated by AWS, Linux, virtualization, infrastructure automation, cloud networking and scalable systems. Mission statement: build infrastructure that is reliable, scalable and simple.</p>
+          <dl class="identity__facts">
+            <div><dt>University</dt><dd>GLA University, Mathura</dd></div>
+            <div><dt>Degree</dt><dd>B.Tech CSE, Cloud Computing</dd></div>
+            <div><dt>Duration</dt><dd>2024 - 2028</dd></div>
+            <div><dt>CPI</dt><dd>7.39 / 10</dd></div>
+            <div><dt>Location</dt><dd>Mathura, Uttar Pradesh, India</dd></div>
+            <div><dt>Cloud Club</dt><dd>Technical Team Member</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section stack" id="stack" aria-labelledby="stack-title">
+        <div class="section__header reveal">
+          <p class="eyebrow">Technology Stack</p>
+          <h2 id="stack-title">Services, tools and operating layers.</h2>
+          <p>Skills are represented as operational cloud services, not generic progress bars.</p>
+        </div>
+        <div class="service-grid reveal" id="service-grid"></div>
+      </section>
+
+      <section class="section deployments" id="deployments" aria-labelledby="deployments-title">
+        <div class="section__header reveal">
+          <p class="eyebrow">Project Control</p>
+          <h2 id="deployments-title">Deployments currently on mission.</h2>
+          <p>Each project is treated as an active infrastructure deployment with status, scope and action paths.</p>
+        </div>
+        <div class="deployment-grid reveal" id="deployment-grid"></div>
+      </section>
+
+      <section class="section timeline" id="history" aria-labelledby="history-title">
+        <div class="section__header reveal">
+          <p class="eyebrow">Deployment History</p>
+          <h2 id="history-title">A timeline of infrastructure growth.</h2>
+        </div>
+        <ol class="timeline__list reveal" id="timeline-list"></ol>
+      </section>
+
+      <section class="section credentials" id="credentials" aria-labelledby="credentials-title">
+        <div class="section__header reveal">
+          <p class="eyebrow">Verified Credentials</p>
+          <h2 id="credentials-title">Certifications with verification routes.</h2>
+        </div>
+        <div class="credential-grid reveal" id="credential-grid"></div>
+      </section>
+
+      <section class="section comms" id="contact" aria-labelledby="contact-title">
+        <div class="section__header reveal">
+          <p class="eyebrow">Communication Channel</p>
+          <h2 id="contact-title">Open a secure route.</h2>
+          <p>Recruiters, collaborators and cloud builders can reach the right channel directly.</p>
+        </div>
+        <div class="comms__grid reveal" id="communication-grid"></div>
+      </section>
+
+      <section class="section terminal-section" id="terminal" aria-labelledby="terminal-title">
+        <div class="section__header reveal">
+          <p class="eyebrow">Interactive Terminal</p>
+          <h2 id="terminal-title">Run mission commands.</h2>
+        </div>
+        <div class="terminal reveal" data-terminal>
+          <div class="terminal__bar">
+            <span></span><span></span><span></span>
+            <strong>shivam@mission-control:~</strong>
+          </div>
+          <div class="terminal__output" data-terminal-output aria-live="polite"></div>
+          <form class="terminal__input-line" data-terminal-form autocomplete="off">
+            <label for="terminal-input">$</label>
+            <input id="terminal-input" data-terminal-input type="text" spellcheck="false" aria-label="Mission terminal command" autocomplete="off">
+          </form>
+        </div>
+      </section>
+
+      <section class="section recruiter-panel" id="recruiter-panel" aria-labelledby="recruiter-title" hidden>
+        <div class="section__header">
+          <p class="eyebrow">Recruiter Mode</p>
+          <h2 id="recruiter-title">Critical signal, no ceremony.</h2>
+        </div>
+        <div class="recruiter-grid">
+          <article>
+            <h3>Professional Summary</h3>
+            <p>Cloud Computing & DevOps undergraduate with hands-on private IaaS and AWS infrastructure experience.</p>
+          </article>
+          <article>
+            <h3>Education</h3>
+            <p>B.Tech CSE, Cloud Computing, GLA University. Current CPI: 7.39 / 10.</p>
+          </article>
+          <article>
+            <h3>High-Signal Skills</h3>
+            <p>AWS, OpenNebula, Linux, VPC, S3, EC2, KVM, Git, Python, Java, Docker and Terraform learning path.</p>
+          </article>
+          <article>
+            <h3>Best Fit</h3>
+            <p>Cloud infrastructure, DevOps trainee, cloud support, Linux and AWS-focused internship roles.</p>
+          </article>
+        </div>
+        <div class="recruiter-actions">
+          <a class="button button--primary" href="assets/resume/Shivam_Rawat.pdf" download>Download Resume</a>
+          <a class="button button--ghost" href="mailto:chshivamrawat@gmail.com">Email Shivam</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__terminal" aria-label="Mission complete footer">
+        <span>$ exit</span>
+        <span>Mission Complete.</span>
+        <span>Status: Operational</span>
+        <span>Connection terminated.</span>
+        <span class="cursor-block" aria-hidden="true"></span>
+      </div>
+      <div>
+        <img src="assets/logo/logo.svg" alt="" width="44" height="44" loading="lazy">
+        <p>Shivam Rawat</p>
+        <small>Cloud Computing & DevOps Engineer</small>
+      </div>
+    </footer>
+
+    <script src="assets/js/app.js" defer></script>
+    <script src="assets/js/dashboard.js" defer></script>
+    <script src="assets/js/globe.js" defer></script>
+    <script src="assets/js/recruiter.js" defer></script>
+    <script src="assets/js/terminal.js" defer></script>
+  </body>
+</html>

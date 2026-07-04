@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://notshivamrawat.github.io/Mission-Control/sitemap.xml

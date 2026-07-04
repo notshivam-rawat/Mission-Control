@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Mission Control SR Logo</title>
+  <desc id="desc">SR initials inside a hexagonal cloud badge.</desc>
+  <defs>
+    <linearGradient id="g" x1="24" x2="104" y1="18" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <path fill="#0B0F14" stroke="url(#g)" stroke-width="6" d="M64 8 112 36v56l-48 28-48-28V36L64 8Z"/>
+  <path fill="none" stroke="#22C55E" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" d="M38 74h50a16 16 0 0 0 1-32 22 22 0 0 0-41-8 15 15 0 0 0-10 40Z" opacity=".9"/>
+  <text x="64" y="77" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="33" font-weight="800" text-anchor="middle">SR</text>
+</svg>
