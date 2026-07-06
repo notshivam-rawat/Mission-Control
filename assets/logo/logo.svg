@@ -1,13 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
   <title id="title">Mission Control SR Logo</title>
-  <desc id="desc">SR initials inside a hexagonal cloud badge.</desc>
+  <desc id="desc">A premium hexagonal cloud badge with circuit traces and the letter S.</desc>
   <defs>
-    <linearGradient id="g" x1="24" x2="104" y1="18" y2="110" gradientUnits="userSpaceOnUse">
+    <linearGradient id="edge" x1="20" x2="108" y1="16" y2="112" gradientUnits="userSpaceOnUse">
       <stop stop-color="#06B6D4"/>
       <stop offset="1" stop-color="#3B82F6"/>
     </linearGradient>
   </defs>
-  <path fill="#0B0F14" stroke="url(#g)" stroke-width="6" d="M64 8 112 36v56l-48 28-48-28V36L64 8Z"/>
-  <path fill="none" stroke="#22C55E" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" d="M38 74h50a16 16 0 0 0 1-32 22 22 0 0 0-41-8 15 15 0 0 0-10 40Z" opacity=".9"/>
-  <text x="64" y="77" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="33" font-weight="800" text-anchor="middle">SR</text>
+  <path fill="#0B0F14" stroke="url(#edge)" stroke-width="6" d="M64 8 112 36v56l-48 28-48-28V36L64 8Z"/>
+  <path fill="none" stroke="#1E293B" stroke-width="2" d="M64 20 100 41v46l-36 21-36-21V41l36-21Z"/>
+  <path fill="none" stroke="#06B6D4" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M38 71h45a14 14 0 0 0 1-28 20 20 0 0 0-38-7 14 14 0 0 0-8 35Z"/>
+  <path fill="none" stroke="#22C55E" stroke-linecap="round" stroke-width="4" d="M34 90h22M72 90h22M56 90v-9M72 90v-9M94 90h10"/>
+  <circle cx="34" cy="90" r="3" fill="#22C55E"/>
+  <circle cx="104" cy="90" r="3" fill="#22C55E"/>
+  <path fill="none" stroke="#F8FAFC" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" d="M78 47H58c-8 0-13 4-13 10s5 10 13 10h12c8 0 13 4 13 10s-5 10-13 10H48"/>
 </svg>

@@ -27,7 +27,10 @@ function renderServices() {
     card.innerHTML = `
       <div>
         <img src="${iconPath(service.icon)}" alt="" width="32" height="32" loading="lazy">
-        <h3>${service.name}</h3>
+        <div class="service-card__title">
+          <h3>${service.name}</h3>
+          <span class="service-status">${service.status}</span>
+        </div>
         <p>${service.detail}</p>
       </div>
       <span class="chip">${service.category}</span>
@@ -43,10 +46,9 @@ function renderDeployments() {
   window.MissionData.projects.forEach((project) => {
     const card = createElement("article", "deployment-card");
     const chips = project.tech.map((item) => `<span class="chip">${item}</span>`).join("");
-    const actions = [
-      project.github ? `<a class="text-link" href="${project.github}" target="_blank" rel="noopener noreferrer">GitHub</a>` : "",
-      project.demo ? `<a class="text-link" href="${project.demo}" target="_blank" rel="noopener noreferrer">Demo</a>` : ""
-    ].filter(Boolean).join(" ");
+    const github = project.github
+      ? `<a class="text-link" href="${project.github}" target="_blank" rel="noopener noreferrer">GitHub</a>`
+      : `<span class="muted-link">GitHub pending publication</span>`;
 
     card.innerHTML = `
       <div class="deployment-card__top">
@@ -56,12 +58,17 @@ function renderDeployments() {
         </div>
         <span class="status">${project.status}</span>
       </div>
+      <dl class="deployment-spec">
+        <div><dt>Technology</dt><dd>${project.technology}</dd></div>
+        <div><dt>Architecture</dt><dd>${project.architecture}</dd></div>
+      </dl>
       <p>${project.description}</p>
       <div class="chip-row">${chips}</div>
       <details>
-        <summary>Deployment notes</summary>
+        <summary>Expandable Details</summary>
         <p>${project.detail}</p>
-        ${actions ? `<p>${actions}</p>` : "<p>Repository link will be attached after publication review.</p>"}
+        <p><strong>GitHub:</strong> ${github}</p>
+        <p><strong>Future Scope:</strong> ${project.scope}</p>
       </details>
     `;
     target.append(card);
@@ -85,14 +92,18 @@ function renderCredentials() {
 
   window.MissionData.certificates.forEach((certificate) => {
     const card = createElement("article", "credential-card");
+    const isUpcoming = certificate.status === "Upcoming";
     card.innerHTML = `
       <img src="${iconPath("certificate")}" alt="" width="32" height="32" loading="lazy">
-      <span>${certificate.issuer}</span>
+      <div class="credential-card__meta">
+        <span>${certificate.issuer}</span>
+        <strong class="badge ${isUpcoming ? "badge--upcoming" : ""}">${certificate.status}</strong>
+      </div>
       <h3>${certificate.title}</h3>
-      <p>Verified credential route available.</p>
+      <p>${isUpcoming ? certificate.expected : "Verified credential route available."}</p>
       <div class="credential-actions">
         <a class="button button--ghost" href="${certificate.url}" target="_blank" rel="noopener noreferrer" aria-label="View ${certificate.title} certificate">View</a>
-        <a class="button button--primary" href="${certificate.url}" target="_blank" rel="noopener noreferrer" aria-label="Verify ${certificate.title} certificate">Verify</a>
+        <a class="button button--primary" href="${certificate.url}" target="_blank" rel="noopener noreferrer" aria-label="Verify ${certificate.title} certificate">${isUpcoming ? "Exam Info" : "Verify"}</a>
       </div>
     `;
     target.append(card);

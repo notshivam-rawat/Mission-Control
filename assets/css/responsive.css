@@ -5,11 +5,18 @@
   }
 
   .hero__visual {
-    min-height: 540px;
+    min-height: 560px;
   }
 
-  .portrait-frame {
-    width: min(56%, 360px);
+  .orbital-console {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    width: min(92vw, 520px);
+  }
+
+  .mission-panel {
+    right: 9%;
   }
 
   .dashboard__grid,
@@ -20,6 +27,12 @@
 
   .credential-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .system-hud {
+    display: none;
   }
 }
 
@@ -60,19 +73,19 @@
   }
 
   .hero__visual {
-    min-height: 460px;
-  }
-
-  .orbital-console {
-    width: min(92vw, 440px);
-  }
-
-  .portrait-frame {
-    width: min(62%, 300px);
+    min-height: 520px;
   }
 
   .console-card--top {
     right: 0;
+  }
+
+  .console-card--bottom {
+    left: 0;
+  }
+
+  .terminal-hint {
+    bottom: 8%;
   }
 
   .deployment-grid,
@@ -102,7 +115,7 @@
   }
 
   .hero h1 {
-    font-size: clamp(2.75rem, 15vw, 4rem);
+    font-size: clamp(2.75rem, 14vw, 4rem);
   }
 
   .hero__actions,
@@ -116,12 +129,24 @@
   }
 
   .hero__visual {
-    min-height: 420px;
+    min-height: 500px;
   }
 
-  .portrait-frame {
-    right: 0.25rem;
-    width: 58%;
+  .mission-panel,
+  .terminal-hint {
+    position: relative;
+    right: auto;
+    left: auto;
+    bottom: auto;
+    width: 100%;
+    margin-top: 0.75rem;
+  }
+
+  .orbital-console {
+    position: relative;
+    left: 0;
+    transform: none;
+    width: 100%;
   }
 
   .console-card {
@@ -141,8 +166,16 @@
     min-height: 140px;
   }
 
-  .deployment-card__top {
+  .deployment-card__top,
+  .service-card__title,
+  .credential-card__meta {
     flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .service-status,
+  .badge {
+    margin-top: 0;
   }
 
   .terminal__output {
@@ -156,15 +189,11 @@
 }
 
 @media (max-width: 380px) {
-  .hero__visual {
-    min-height: 360px;
-  }
-
-  .portrait-frame {
-    width: 64%;
-  }
-
   .console-card {
     display: none;
+  }
+
+  .hero__visual {
+    min-height: auto;
   }
 }

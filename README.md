@@ -1,16 +1,36 @@
 # Mission Control
 
-Mission Control is the personal portfolio of Shivam Rawat.
+Mission Control is Shivam Rawat's cloud engineering portfolio: a static, production-ready personal site designed around infrastructure operations rather than a generic portfolio layout.
 
-The project is being generated according to the specifications defined in:
+## Identity
 
-- MISSION.md
-- PROFILE.md
-- DESIGN_RULES.md
-- ASSETS.md
-- CODEX.md
-- PROMPT.md
+- Owner: Shivam Rawat
+- Role: Cloud Computing & DevOps Undergraduate
+- Focus: AWS, OpenNebula, Linux, networking, virtualization and infrastructure automation
+- Tagline: Building the Future with Cloud
 
-Do not overwrite these files.
+## Implementation
 
-Generate the portfolio around them.
+- Semantic HTML5
+- Modern CSS with custom properties, responsive grid systems and reduced-motion support
+- Vanilla JavaScript modules for dashboard rendering, infrastructure globe, recruiter mode and terminal behavior
+- Custom SVG logo and cloud engineer workstation illustration
+- SEO metadata, Schema.org structured data, Open Graph, Twitter Card, `robots.txt`, `sitemap.xml` and `404.html`
+
+## Local Preview
+
+Open `index.html` directly in a browser, or run:
+
+```bash
+npm start
+```
+
+## Portfolio Routes
+
+- Main experience: `index.html`
+- Recruiter mode: `index.html#recruiter`
+- Resume: `assets/resume/Shivam_Rawat.pdf`
+
+## Notes
+
+The site is built for static hosting on GitHub Pages, AWS S3 or CloudFront. It avoids frontend frameworks and heavy dependencies by design.

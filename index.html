@@ -12,12 +12,12 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Mission Control | Shivam Rawat">
     <meta property="og:description" content="Cloud Computing and DevOps portfolio for Shivam Rawat.">
-    <meta property="og:image" content="assets/images/og-image.png">
+    <meta property="og:image" content="https://notshivamrawat.github.io/Mission-Control/assets/images/og-image.png">
     <meta property="og:url" content="https://notshivamrawat.github.io/Mission-Control/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Mission Control | Shivam Rawat">
     <meta name="twitter:description" content="Building the Future with Cloud.">
-    <meta name="twitter:image" content="assets/images/og-image.png">
+    <meta name="twitter:image" content="https://notshivamrawat.github.io/Mission-Control/assets/images/og-image.png">
     <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
     <link rel="alternate icon" href="favicon.ico">
     <link rel="apple-touch-icon" href="assets/logo/favicon.svg">
@@ -50,7 +50,7 @@
           "@type": "CollegeOrUniversity",
           "name": "GLA University, Mathura"
         },
-        "knowsAbout": ["AWS", "OpenNebula", "Linux", "DevOps", "Cloud Infrastructure", "Docker", "Terraform"]
+        "knowsAbout": ["AWS", "Microsoft Azure", "Oracle Cloud Infrastructure", "OpenNebula", "Linux", "DevOps", "Cloud Infrastructure", "Docker", "Terraform", "Networking", "IAM"]
       }
     </script>
   </head>
@@ -62,15 +62,20 @@
         <img src="assets/logo/logo.svg" alt="Mission Control SR logo" width="64" height="64">
         <div>
           <p class="eyebrow">Mission Control</p>
-          <h1>Booting cloud operations</h1>
+          <h1>Engineering startup sequence</h1>
         </div>
-        <div class="loader__checks" aria-hidden="true">
-          <span>Identity verified</span>
-          <span>Deployments online</span>
-          <span>Comms secure</span>
+        <div class="loader__checks">
+          <span data-loader-status>Initializing Mission Control...</span>
+          <i aria-hidden="true"></i>
         </div>
       </div>
     </div>
+
+    <aside class="system-hud" aria-label="System status">
+      <span>SYSTEM STATUS</span>
+      <strong><i aria-hidden="true"></i>Operational</strong>
+      <time data-clock aria-label="Indian Standard Time"></time>
+    </aside>
 
     <header class="site-header" data-header>
       <nav class="nav" aria-label="Primary navigation">
@@ -98,7 +103,7 @@
         <div class="hero__grid">
           <div class="hero__copy reveal">
             <p class="eyebrow">Cloud Operations Center</p>
-            <h1 id="hero-title">Building the Future with Cloud</h1>
+            <h1 id="hero-title">Building the <span>Future with Cloud</span></h1>
             <p class="hero__subtitle">Cloud Computing & DevOps Undergraduate</p>
             <p class="hero__description">Designing scalable cloud infrastructure, building private cloud platforms, and continuously learning modern DevOps technologies.</p>
             <div class="hero__actions">
@@ -107,18 +112,24 @@
             </div>
           </div>
 
-          <div class="hero__visual reveal" aria-label="Mission dashboard with animated cloud routes">
-            <div class="portrait-frame">
-              <img src="assets/images/profile-black.jpg" alt="Shivam Rawat in a black shirt" width="520" height="650" fetchpriority="high">
-            </div>
+          <div class="hero__visual reveal" aria-label="Mission dashboard with animated cloud infrastructure globe">
             <div class="orbital-console" aria-hidden="true">
               <canvas id="globe-canvas" width="520" height="520"></canvas>
               <div class="console-card console-card--top">
-                <span>Region</span><strong>ap-south-1</strong>
+                <span>Infrastructure Globe</span><strong>Global Routes</strong>
               </div>
               <div class="console-card console-card--bottom">
                 <span>Mission Status</span><strong>Operational</strong>
               </div>
+            </div>
+            <div class="mission-panel mission-panel--primary" aria-hidden="true">
+              <span>Control Plane</span>
+              <strong>AWS / OpenNebula</strong>
+              <p>Cloud nodes, packets and server routes synchronized.</p>
+            </div>
+            <div class="terminal-hint" aria-hidden="true">
+              <span>shivam@mission-control:~$</span>
+              <strong>type help</strong>
             </div>
           </div>
         </div>
@@ -135,7 +146,7 @@
 
       <section class="section identity" id="identity" aria-labelledby="identity-title">
         <div class="identity__image reveal">
-          <img src="assets/images/profile-blue.jpg" alt="Shivam Rawat in a blue blazer" width="520" height="650" loading="lazy">
+          <img src="assets/images/cloud-engineer-workstation.svg" alt="Minimal illustration of a young cloud engineer working at a three-monitor infrastructure workstation" width="720" height="620" loading="lazy">
         </div>
         <div class="identity__content reveal">
           <p class="eyebrow">Identity Service</p>
@@ -144,11 +155,11 @@
           <p>Motivated by AWS, Linux, virtualization, infrastructure automation, cloud networking and scalable systems. Mission statement: build infrastructure that is reliable, scalable and simple.</p>
           <dl class="identity__facts">
             <div><dt>University</dt><dd>GLA University, Mathura</dd></div>
-            <div><dt>Degree</dt><dd>B.Tech CSE, Cloud Computing</dd></div>
+            <div><dt>Degree</dt><dd>B.Tech CSE</dd></div>
+            <div><dt>Specialization</dt><dd>Cloud Computing & DevOps</dd></div>
             <div><dt>Duration</dt><dd>2024 - 2028</dd></div>
-            <div><dt>CPI</dt><dd>7.39 / 10</dd></div>
             <div><dt>Location</dt><dd>Mathura, Uttar Pradesh, India</dd></div>
-            <div><dt>Cloud Club</dt><dd>Technical Team Member</dd></div>
+            <div><dt>GLOUD CLUB</dt><dd>Technical Team Member</dd></div>
           </dl>
         </div>
       </section>
@@ -226,11 +237,11 @@
           </article>
           <article>
             <h3>Education</h3>
-            <p>B.Tech CSE, Cloud Computing, GLA University. Current CPI: 7.39 / 10.</p>
+            <p>B.Tech CSE with Cloud Computing & DevOps specialization, GLA University, 2024 - 2028.</p>
           </article>
           <article>
             <h3>High-Signal Skills</h3>
-            <p>AWS, OpenNebula, Linux, VPC, S3, EC2, KVM, Git, Python, Java, Docker and Terraform learning path.</p>
+            <p>AWS, Azure learning path, OCI, OpenNebula, Linux, networking, virtualization, Git, Python, Java, Docker, Terraform, CI/CD and Kubernetes learning path.</p>
           </article>
           <article>
             <h3>Best Fit</h3>

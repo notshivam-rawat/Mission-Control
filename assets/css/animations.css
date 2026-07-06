@@ -1,6 +1,6 @@
 @keyframes loaderPulse {
-  0%, 100% { opacity: 0.5; transform: scaleX(0.92); }
-  50% { opacity: 1; transform: scaleX(1); }
+  0%, 100% { opacity: 0.94; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-2px); }
 }
 
 @keyframes statusPulse {
@@ -18,8 +18,14 @@
   to { transform: rotate(360deg); }
 }
 
+@keyframes backgroundScan {
+  0% { transform: translateY(-18%); opacity: 0; }
+  20%, 70% { opacity: 0.45; }
+  100% { transform: translateY(118%); opacity: 0; }
+}
+
 .loader__panel {
-  animation: loaderPulse 1800ms ease-in-out infinite;
+  animation: loaderPulse 2200ms ease-in-out infinite;
 }
 
 .reveal {
@@ -34,6 +40,7 @@
 }
 
 .status::before,
+.system-hud i,
 .metric-card::after,
 .deployment-card::after {
   animation: statusPulse 2400ms ease-in-out infinite;
@@ -52,8 +59,17 @@
 .orbital-console::after {
   inset: 22%;
   border-color: rgba(59, 130, 246, 0.22);
-  animation: routeDrift 32s linear infinite;
+  animation: routeDrift 46s linear infinite;
   border-style: dashed;
+}
+
+.hero__visual::before {
+  position: absolute;
+  inset: 4% 0 auto;
+  height: 1px;
+  content: "";
+  background: linear-gradient(90deg, transparent, rgba(6, 182, 212, 0.6), transparent);
+  animation: backgroundScan 8s ease-in-out infinite;
 }
 
 .cursor-block {
@@ -69,7 +85,8 @@ body.reduce-motion * {
 
 body.recruiter-mode .orbital-console,
 body.recruiter-mode .loader,
-body.recruiter-mode .terminal-section {
+body.recruiter-mode .terminal-section,
+body.recruiter-mode .system-hud {
   display: none !important;
 }
 
