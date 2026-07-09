@@ -2,3 +2,15 @@ node_modules/
 .DS_Store
 .vscode/settings.json
 dist/
+# Ignore debug and binary files
+debug.log
+kickbacks.ai.vsix
+.agents/
+
+# Ignore documentation markdown files (except README.md and profile.md)
+ASSETS.md
+CODEX.md
+DESIGN_RULES.md
+MISSION.md
+PROMPT.md
+V2_REFACTOR_PROMPT.md

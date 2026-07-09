@@ -58,7 +58,7 @@ LinkedIn:
 https://www.linkedin.com/in/shivam-rawat-51b527326
 
 GitHub:
-https://github.com/Notshivamrawat
+https://github.com/notshivam-rawat
 
 ---
 
@@ -385,7 +385,7 @@ assets/resume/Shivam_Rawat.pdf
 # Social Links
 
 GitHub:
-https://github.com/Notshivamrawat
+https://github.com/notshivam-rawat
 
 LinkedIn:
 https://www.linkedin.com/in/shivam-rawat-51b527326

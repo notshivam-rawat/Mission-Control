@@ -11,7 +11,7 @@ window.MissionData = {
     email: "chshivamrawat@gmail.com",
     academicEmail: "shivam.rawat_cs24@gla.ac.in",
     phone: "+91 7302630600",
-    github: "https://github.com/Notshivamrawat",
+    github: "https://github.com/notshivam-rawat",
     linkedin: "https://www.linkedin.com/in/shivam-rawat-51b527326",
     resume: "assets/resume/Shivam_Rawat.pdf"
   },
@@ -115,7 +115,7 @@ window.MissionData = {
     { title: "Microsoft Azure Administrator Associate", issuer: "Microsoft", status: "Upcoming", expected: "Expected July 2026", url: "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/" }
   ],
   contacts: [
-    { label: "GitHub", detail: "Notshivamrawat", url: "https://github.com/Notshivamrawat", icon: "github" },
+    { label: "GitHub", detail: "notshivam-rawat", url: "https://github.com/notshivam-rawat", icon: "github" },
     { label: "LinkedIn", detail: "Professional network", url: "https://www.linkedin.com/in/shivam-rawat-51b527326", icon: "linkedin" },
     { label: "Resume", detail: "Download deployment profile", url: "assets/resume/Shivam_Rawat.pdf", icon: "download" },
     { label: "Email", detail: "chshivamrawat@gmail.com", url: "mailto:chshivamrawat@gmail.com", icon: "mail" }
